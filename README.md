@@ -24,6 +24,7 @@
 | [0283-move-zeroes](https://github.com/Sayan59das/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Sayan59das/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Sayan59das/DSA/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Sayan59das/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0735-asteroid-collision](https://github.com/Sayan59das/DSA/tree/master/0735-asteroid-collision) |
 ## Two Pointers
@@ -70,6 +71,7 @@
 | [0217-contains-duplicate](https://github.com/Sayan59das/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Sayan59das/DSA/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Sayan59das/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0496-next-greater-element-i](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Sayan59das/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Prefix Sum
 |  |
@@ -151,6 +153,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sayan59das/DSA/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/Sayan59das/DSA/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/Sayan59das/DSA/tree/master/0735-asteroid-collision) |
 | [1544-make-the-string-great](https://github.com/Sayan59das/DSA/tree/master/1544-make-the-string-great) |
 ## Binary Search
@@ -208,4 +211,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sayan59das/DSA/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
