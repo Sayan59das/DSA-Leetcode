@@ -1,24 +1,29 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        HashMap<Integer, Integer> map = new HashMap<>();
+        int[] pre = new int[nums.length];
+        pre[0] = nums[0];
 
-        map.put(0,1);
-        int presum = 0;
+        for(int i = 1; i < nums.length; i++){
+            pre[i] = pre[i-1]+nums[i];
+        }
+        HashMap<Integer, Integer> map = new HashMap<>();
         int count = 0;
-        for(int i = 0; i < nums.length; i++){
-            presum+=nums[i];
-            int remove = presum - k;
-            if(map.containsKey(remove)){
-                count+=map.get(remove);
+        for(int j = 0; j < pre.length; j++){
+            if(pre[j] == k){
+                count+=1;
             }
-            if(map.containsKey(presum)){
-                map.put(presum, map.get(presum)+1);
+            int val = pre[j] - k;
+            if(map.containsKey(val)){
+                count+=map.get(val);
+            }
+            if(map.containsKey(pre[j])){
+                map.put(pre[j], map.get(pre[j])+1);
             }
             else{
-                map.put(presum, 1);
+                map.put(pre[j], 1);
             }
         }
-
         return count;
+        
     }
 }
