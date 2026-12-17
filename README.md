@@ -14,6 +14,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Sayan59das/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sayan59das/DSA/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Sayan59das/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Sayan59das/DSA/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Sayan59das/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -39,6 +40,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sayan59das/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sayan59das/DSA/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sayan59das/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Sayan59das/DSA/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Sayan59das/DSA/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Sayan59das/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -107,6 +109,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Sayan59das/DSA/tree/master/0053-maximum-subarray) |
 | [0509-fibonacci-number](https://github.com/Sayan59das/DSA/tree/master/0509-fibonacci-number) |
 ## Recursion
@@ -157,6 +160,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sayan59das/DSA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/Sayan59das/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -220,6 +224,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sayan59das/DSA-Leetcode/tree/master/0503-next-greater-element-ii) |
 ## Sliding Window
